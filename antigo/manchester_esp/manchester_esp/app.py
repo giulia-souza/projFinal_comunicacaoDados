@@ -20,8 +20,8 @@ import numpy as np
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
 from matplotlib.figure import Figure
 
-import link
-import manchester as m
+import antigo.manchester_esp.manchester_esp.link as link
+import antigo.manchester_esp.manchester_esp.manchester as m
 
 BITS_NA_TELA = 64
 

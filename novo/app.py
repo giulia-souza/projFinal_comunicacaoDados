@@ -133,7 +133,7 @@ class App(tk.Tk):
         f = ttk.LabelFrame(corpo, text=" TRANSMISSÃO  (envio) ")
         f.grid(row=0, column=0, sticky="nsew", padx=4)
         ttk.Label(f, text="Mensagem escrita:", font=("TkDefaultFont", 9, "bold")).pack(anchor="w", pady=(6, 0))
-        self.var_texto = tk.StringVar(value="Olá UTFPR - João")
+        self.var_texto = tk.StringVar(value="Olá Giulia")
         ttk.Entry(f, textvariable=self.var_texto).pack(fill="x")
 
         self.var_teste = tk.BooleanVar(value=False)

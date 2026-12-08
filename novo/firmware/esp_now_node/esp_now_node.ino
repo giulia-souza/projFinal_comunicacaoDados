@@ -21,7 +21,7 @@
 #include <esp_wifi.h>
 
 // ======== MUDE AQUI: 1, 2 ou 3 =========
-#define ROLE 1
+#define ROLE 2
 // =======================================
 
 #define ROLE_S1 1
